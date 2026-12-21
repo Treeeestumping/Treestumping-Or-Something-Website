@@ -1,0 +1,82 @@
+text {
+        color: white;
+    }
+    body{
+        background: rgb(3, 40, 54);
+        color: white;
+        max-width: 700px;
+    }
+    tr{
+        background: rgb(136, 23, 106);
+    }
+    td{
+        background: rgb(85, 18, 59);
+    }
+    h2{
+        border-bottom: 10px dotted rgb(136, 23, 106);
+        background: rgb(85, 18, 59);
+    }
+    a {
+  color: rgb(57, 192, 30);
+}
+    a:hover,
+    a:focus {
+  color: rgb(60, 138, 30);
+  text-decoration: none;
+}
+    a:visited{
+  color: rgb(60, 138, 30);
+}
+
+    @font-face {
+  font-family: 'sans';
+  src: url(https://treestumping.neocities.org/sans/ldfcomicsans-jj7l-webfont.woff);
+}
+
+    .recipe-image {
+  border: 5px solid rgb(136, 23, 106);
+  border-radius: 25px;
+  height: 140px;
+  float: right;
+  margin: 15px;
+}
+    .sans
+  {
+  font-family:sans;
+}
+    .yikes
+  {
+  font-weight: bold;
+  font-size: 20px;
+  color: rgb(258, 25, 25);
+}
+    .green-pippins {
+  margin: 15px;
+}
+    .shadow-guy {
+  position: absolute;
+  top: 175px;
+  right: 30px;
+}
+
+    #fixedToLeft {
+        position: fixed; /* fizes it like glue foreva (NEAT!!!!) */
+        left: 750px; 
+        max-width: 700px;
+}
+
+    #tableOfContent {
+        background: rgb(85, 18, 59);
+        height: 200px;
+        overflow-y: auto;
+        overflow-x: hidden;
+}
+    #tableOfContent::-webkit-scrollbar {
+      width: 0;
+      /* remove scrollbar space (i jus copy and pasted this btw ToT */
+      background: transparent;
+      /* to make scrollbar invisible */
+}
+    #tableOfContent::-webkit-scrollbar-thumb {
+      background: transparent;
+}

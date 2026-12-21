@@ -1,0 +1,220 @@
+/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
+   HTML content. To learn how to do something, just try searching Google for questions like
+   "how to change link color." */
+
+:root {
+  margin: 0;
+  padding: 0;
+
+  background-image: url(https://treestumping.neocities.org/Images/treebg.png);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+    background-position-x: center;
+    background-position-y: center;
+  background-size: cover;
+
+  /*Palette :D*/
+  --color-wood: rgb(109, 76, 61);
+  --color-shell: rgb(242, 250, 252);
+  --color-ocean: rgb(136, 208, 221);
+  --color-clover: rgb(132, 193, 158);
+
+  font-size: 12px;
+  line-height: 1.3em;
+  color: var(--color-wood);
+  font-family: 'Verdana', 'sans';
+  
+  --main-container-width: 900px;
+  --background-color: var(--color-shell);
+  --border-size: 1px;
+  --border-type: dotted;
+  --border-color: var(--color-wood);
+  
+
+  
+  --flex-gap: 10px;
+  
+  --nav-box-margin: 10px;
+  --nav-box-padding: 0px;
+  --nav-box-height: 50px;
+  --nav-box-width: 170px;
+
+  --side-bar-margin: 10px;
+  --side-bar-padding: 10px;
+  --side-bar-height: 500px;
+  --side-bar-width: 170px;
+  --side-bar-overflow: 100px;
+
+  --main-bar-margin: 0px;
+  --main-bar-padding: 25px;
+  --main-bar-height: auto;
+  --main-bar-width: 300px;
+  --main-bar-overflow: 100px;
+
+  --footer-margin: 10px;
+  --footer-padding: 10px;
+  --footer-height: 70px;
+  --footer-width: auto;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  
+  background-image: url();
+  background-attachment: fixed;
+  background-position: center;
+    background-position-x: center;
+    background-position-y: center;
+  background-size: cover;
+
+  text-align: center;
+}
+h1 {
+  padding-bottom: 10px;
+  border-bottom: 5px dotted var(--color-wood);
+}
+
+#main-container {
+  background-color: rgb(136, 208, 221);
+  max-width: var(--main-container-width);  
+  margin: 0 auto;
+    margin-top: 3%;
+    margin-right: auto;
+    margin-bottom: 0px;
+    margin-left: auto;
+}
+
+  #header { /* heading stuff is all hard coded rn lel */
+    color: n/a;
+    font-weight: bold;
+    line-height: 25px;
+    height: 100px;
+}
+  .wrap-header {
+    padding: 10px;
+    font-size: 25px;
+}
+
+  .flex-container {
+    display: flex;
+    margin-bottom: var(--flex-bottom);
+}
+  .nav-bar { /* ADDED CLASS TO THE FLEX CONTAINER DUDE */
+    color: n/a;
+}
+    #nav-box {
+      margin: 0 auto;
+        margin-top: 0px;
+        margin-right: var(--nav-box-margin);
+        margin-bottom: var(--nav-box-margin);
+        margin-left: 0px;
+      height: var(--nav-box-height);
+      width: var(--nav-box-width);
+      background-color: var(--background-color); 
+      border: var(--border-size) var(--border-type) var(--border-color);
+}
+    .wrap-nav-box {
+      padding: var(--nav-box-padding);
+}
+    #flex-side-bar {
+      height: var(--side-bar-height);
+      background-color: var(--background-color);
+      margin-right: var(--side-bar-margin);
+      width: var(--side-bar-width);
+      border: var(--border-size) var(--border-type) var(--border-color);
+    }
+    .wrap-side-bar {
+      color: n/a;
+      padding: var(--side-bar-padding);
+      overflow: var(--side-bar-overflow);
+}
+
+    #flex-main-bar {
+      background-color: var(--background-color);
+      margin-right: var(--main-bar-margin);
+      width: var(--main-bar-width);
+      text-align: left;
+      border: var(--border-size) var(--border-type) var(--border-color);
+    }
+    .wrap-main-bar {
+      padding: var(--main-bar-padding);
+      height: var(--main-bar-height);
+      overflow: var(--main-bar-overflow);
+}
+    .art {
+      text-align: center;
+      width: auto;
+}
+
+  #footer {
+    background-color: var(--background-color);
+    margin-top: var(--footer-margin);
+
+    height: var(--footer-height);
+    border: var(--border-size) var(--border-type) var(--border-color);
+  }
+  .wrap-footer {
+    
+    padding: var(--footer-padding);
+}
+
+.class-name { /* a "." (dot) beginning means its for a classname */
+  color: darkslategray;
+  font-weight: bold;
+}
+#side-bar-breaker { /* a "#" (sharp) beginning means its for a id */
+  color: var(--color-shell);
+  background-color: var(--color-ocean);
+  font-weight: bold;
+}
+#right-image {
+  float: right;
+  background-color: var(--color-shell);
+}
+
+a { /* "a" means the link decor btw idk why ToT */
+  color: var(--color-ocean);
+}
+a:hover,
+a:focus {
+  color: rgb(0, 134, 139);
+  text-decoration: none;
+}
+    #table-of-content {
+        border: var(--border-size) var(--border-type) var(--border-color);
+        border-radius: 5px;
+        padding-left: 10px;
+        margin-bottom: 12px;
+        height: 125px;
+        overflow-y: auto;
+        overflow-x: hidden;
+}
+    #table-of-content::-webkit-scrollbar {
+      width: 5px;
+      /* remove scrollbar space (i jus copy and pasted this btw ToT */
+      background: var(--color-ocean);
+      /* to make scrollbar invisible */
+}
+    #table-of-content::-webkit-scrollbar-thumb {
+      background: var(--color-wood);
+}
+
+@media screen and (max-width: 767px) { /* what is this ?????? magic i think*/
+  .flex-container {
+    flex-wrap: wrap;
+  }
+  #nav-box { /* amazing solution by me!!!!!*/
+    display: none;
+  }
+  #flex-side-bar {
+    width: 100%;
+    height: auto;
+    margin-right: 0px;
+    margin-bottom: var(--side-bar-margin);
+  }
+  #flex-main-bar {
+    width: 100%;
+  }
+}
